@@ -1,2 +1,2 @@
-app-emulation/qemu sdl usb
+app-emulation/qemu io-uring sdl usb QEMU_SOFTMMU_TARGETS: aarch64 arm i386 x86_64 QEMU_USER_TARGETS: aarch64 arm i386 x86_64
 media-libs/libsdl2 gles2

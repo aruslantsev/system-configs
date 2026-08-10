@@ -15,6 +15,7 @@ app-misc/wayland-utils
 app-office/libreoffice
 app-portage/gentoolkit
 app-shells/bash-completion
+app-text/tree
 dev-debug/strace
 dev-util/vulkan-tools
 dev-vcs/git

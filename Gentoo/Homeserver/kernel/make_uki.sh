@@ -10,5 +10,5 @@ fi
 
 KVER="${1}"
 dracut --kver ${KVER} \
-	&& mv /boot/EFI/Linux/linux-${KVER}-*.efi /boot/linux-${KVER}.efi.orig \
+	&& mv /boot/EFI/Linux/linux-${KVER}-*.efi /boot/linux-${KVER}.efi \
 	&& echo "Success" || echo "Failed"
