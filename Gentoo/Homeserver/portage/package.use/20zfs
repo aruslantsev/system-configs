@@ -1,0 +1,2 @@
+sys-fs/zfs-kmod initramfs strip -modules-compress modules-sign -rootfs
+sys-fs/zfs -rootfs

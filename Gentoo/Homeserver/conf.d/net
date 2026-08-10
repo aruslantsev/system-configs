@@ -3,10 +3,16 @@ dns_domain_lo="localdomain"
 config_eth0="null"
 config_eth1="null"
 slaves_bond0="eth0 eth1"
+# config_bond0="null"
 config_bond0="dhcp"
-mode_bond0="balance-rr"
+# mode_bond0="balance-rr"
+mode_bond0="active-backup"
 # balance-alb
 # active-backup
 bond0_downdelay="200"
 bond0_updelay="200"
 bond0_miimon="100"
+
+# bridge_br0="bond0"
+# config_br0="dhcp"
+# rc_net_br0_need="net.bond0"

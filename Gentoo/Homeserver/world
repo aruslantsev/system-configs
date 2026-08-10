@@ -15,7 +15,6 @@ dev-debug/strace
 dev-vcs/git
 net-analyzer/nmap
 net-analyzer/traceroute
-net-dialup/minicom
 net-dns/avahi
 net-firewall/nftables
 net-fs/nfs-utils
@@ -41,6 +40,7 @@ sys-fs/exfatprogs
 sys-fs/lvm2
 sys-fs/mdadm
 sys-fs/xfsprogs
+sys-fs/zfs
 sys-kernel/dracut
 sys-kernel/gentoo-sources
 sys-kernel/installkernel

@@ -19,6 +19,11 @@
 /etc/runlevels/boot/sysctl
 /etc/runlevels/boot/systemd-tmpfiles-setup
 /etc/runlevels/boot/termencoding
+/etc/runlevels/boot/zfs-import
+/etc/runlevels/boot/zfs-load-key
+/etc/runlevels/boot/zfs-mount
+/etc/runlevels/boot/zfs-share
+/etc/runlevels/boot/zfs-zed
 /etc/runlevels/default/acpid
 /etc/runlevels/default/agetty.tty1
 /etc/runlevels/default/agetty.tty2
