@@ -3,8 +3,8 @@
 Versioned snapshots and templates for personal hosts and shared services.
 Not an automated deploy tree — copy or rsync pieces into `/etc` (and related paths) as needed.
 
-Retired trees (`*/old/**`) were pruned from `master`.
-Restore from tag **`archive/pre-cleanup-2026-12`** if needed. Kernel configs are kept in full under each host.
+Retired trees (`*/old/**`) and older kernel configs were pruned from `master`.
+Restore from tag **`archive/pre-cleanup-2026-12`** if needed.
 
 ## Hosts
 
@@ -48,4 +48,4 @@ SSH ad-hoc helpers: [`scripts/ssh/`](scripts/ssh/) — for boot-time reverse tun
 1. Pick the host directory that matches the machine.
 2. Diff against live `/etc` (and Portage files under `/etc/portage`).
 3. Copy only the files you intend to change; reboot/restart services as needed.
-4. Kernel configs live under `Gentoo/<host>/kernel/` (full history of `config-*` files).
+4. Kernel configs: keep the latest (and one previous) under `Gentoo/<host>/kernel/`.

@@ -18,7 +18,7 @@ Enabled in `world` / runlevels:
 | `portage/` | `make.conf`, `package.use` |
 | `nft-ruleset` | Drop-policy firewall (SSH, NFS, Samba, mDNS, …) |
 | `samba/`, `exports` | File sharing |
-| `kernel/` | Full history of `config-*`; `make_uki.sh` |
+| `kernel/` | Latest + one previous `config-*`; `make_uki.sh` |
 | `fstab` | LVM volumes |
 
 ## fstab note: `barrier=0`

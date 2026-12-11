@@ -11,7 +11,7 @@ ASUS ExpertBook laptop: Plasma desktop, TLP, Secure Boot / UKI, module signing w
 | `portage/` | `make.conf`, `package.use` |
 | `tlp/` | Power management |
 | `grub.cfg` / `grub.cfg.secureboot` | Boot + Secure Boot variant |
-| `kernel/` | Full history of `config-*`; `make_uki.sh`, `sign/` |
+| `kernel/` | Latest + one previous `config-*`; `make_uki.sh`, `sign/` |
 | `plasma/SystemMonitor/` | Custom System Monitor pages (sensors) |
 | `nft-ruleset` | Host firewall |
 
