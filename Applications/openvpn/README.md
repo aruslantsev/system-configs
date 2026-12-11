@@ -1,6 +1,8 @@
 # OpenVPN
 
-Setup openvpn server
+Setup openvpn server.
+
+Canonical templates: `configs/client.conf` and `configs/server.conf` (customized; no separate `.example` copies).
 
 Requirements
 ------------
